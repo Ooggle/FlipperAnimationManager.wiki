@@ -40,7 +40,7 @@ $ ./FlipperAM-Linux-x86_64-x.x
 <br>
 
 ## MacOS
-- Download the `FlipperAM-MacOS-arm_64bit-x.x` (for M1 Mac) or the `FlipperAM-MacOS-x86_64-x.x` (for Intel MAC) file from the [Releases page](https://github.com/Ooggle/FlipperAnimationManager/releases)
+- Download the `FlipperAM-MacOS-arm_64bit-x.x` (for M1-3 Mac) or the `FlipperAM-MacOS-x86_64-x.x` (for Intel MAC) file from the [Releases page](https://github.com/Ooggle/FlipperAnimationManager/releases)
 - Open the terminal and cd to the location of the downloaded file, then type the following commands (the filename can change across versions):   
 ```bash
 $ brew install SDL2
